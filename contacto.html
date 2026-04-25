@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - TOTU</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">TOTU</div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#proyecto">El Proyecto</a></li>
+                <li><a href="index.html#clima">Clima</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="contact-container fade-in">
+        <div class="contact-info">
+            <h2>Hablemos de Innovación</h2>
+            <p style="margin-bottom: 2rem; font-size: 1.2rem;">¿Tenés interés en implementar TOTU en tu municipio, escuela o emprendimiento agrícola? Estamos para ayudarte.</p>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Resistencia, Chaco, Argentina</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <span>proyectototu@gmail.com</span>
+            </div>
+        </div>
+
+        <form class="contact-form" id="totu-form">
+            <div class="input-group">
+                <label for="name">Nombre / Organización</label>
+                <input type="text" id="name" required placeholder="Ej: Escuela Agrotécnica N° 1">
+            </div>
+            <div class="input-group">
+                <label for="sector">Sector de Interés</label>
+                <select id="sector">
+                    <option value="agro">Agro y Producción</option>
+                    <option value="educacion">Educación e Investigación</option>
+                    <option value="salud">Salud y Asistencia</option>
+                    <option value="particular">Particular / Otros</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="message">Tu consulta</label>
+                <textarea id="message" rows="5" placeholder="¿En qué podemos ayudarte?"></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Enviar Señal <i class="fas fa-paper-plane"></i></button>
+        </form>
+    </section>
+
+    <footer style="background: var(--primary); color: white; padding: 4rem 10%; text-align: center; border-radius: 60px 60px 0 0; margin-top: 4rem;">
+        <div class="logo" style="color: white; justify-content: center; margin-bottom: 2rem;">TOTU</div>
+        <p>&copy; 2026 TOTU - Meteorotech para el Gran Chaco. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

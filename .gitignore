@@ -1,0 +1,10 @@
+# Carpeta de material de referencia del proyecto (no va al repo)
+Proyecto TOTU/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp

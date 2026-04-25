@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOTU - Meteorotech Inclusiva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-cloud-sun"></i> TOTU
+        </div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#impacto">Impacto</a></li>
+                <li><a href="#clima">Clima Real</a></li>
+                <li><a href="#diccionario">Diccionario</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div class="nav-datetime" id="nav-datetime">
+                <i class="fas fa-calendar-alt"></i>
+                <span id="nav-date">--/--/----</span>
+                <span id="nav-time">--:--</span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <div class="hero-text">
+            <span class="hero-tag"><i class="fas fa-leaf"></i> Meteorotech Inclusiva · Gran Chaco</span>
+            <h1>Avisándote del tiempo;<br>todo el tiempo.</h1>
+            <p>Tecnología 90% más económica, diseñada para la soberanía tecnológica de las comunidades del Chaco.</p>
+            <div class="hero-ctas">
+                <a href="#impacto" class="btn-hero-primary">Ver Nuestro Impacto</a>
+                <a href="#clima" class="btn-hero-secondary"><i class="fas fa-cloud-sun"></i> Clima en vivo</a>
+            </div>
+        </div>
+        <div class="hero-device">
+            <div class="device-glow"></div>
+            <img src="assets/totu-prototipo.jpg" alt="Prototipo real del dispositivo TOTU" class="device-photo">
+            <div class="device-badge">
+                <i class="fas fa-check-circle"></i> Prototipo Real
+            </div>
+        </div>
+    </header>
+
+    <section class="impact-container" id="impacto">
+        <div class="impact-card">
+            <i class="fas fa-recycle"></i>
+            <h3 id="stat-recycle">20</h3>
+            <p>Botellas recicladas por unidad</p>
+        </div>
+        <div class="impact-card">
+            <i class="fas fa-users"></i>
+            <h3 id="stat-people">150k</h3>
+            <p>Hablantes de lenguas originarias</p>
+        </div>
+        <div class="impact-card">
+            <i class="fas fa-eye-slash"></i>
+            <h3 id="stat-braille">10k</h3>
+            <p>Personas con discapacidad visual</p>
+        </div>
+        <div class="impact-card">
+            <i class="fas fa-wifi-slash"></i>
+            <h3 id="stat-offline">25+</h3>
+            <p>Localidades sin internet en NEA</p>
+        </div>
+    </section>
+
+    <section id="clima">
+        <span class="section-tag">Datos en vivo — Provincia del Chaco</span>
+        <h2>Estado Actual del Tiempo</h2>
+        <p style="margin-bottom: 3rem; opacity: 0.7; font-size: 1.1rem;">Monitoreo en tiempo real de las principales localidades del Chaco.</p>
+        <div class="city-weather-grid" id="city-weather-grid">
+            <!-- Las tarjetas se generan dinámicamente por script.js -->
+            <div class="city-card skeleton"><div class="skeleton-inner"></div></div>
+            <div class="city-card skeleton"><div class="skeleton-inner"></div></div>
+            <div class="city-card skeleton"><div class="skeleton-inner"></div></div>
+            <div class="city-card skeleton"><div class="skeleton-inner"></div></div>
+            <div class="city-card skeleton"><div class="skeleton-inner"></div></div>
+            <div class="city-card skeleton"><div class="skeleton-inner"></div></div>
+            <div class="city-card skeleton"><div class="skeleton-inner"></div></div>
+        </div>
+        <p style="margin-top: 2rem; font-size: 0.85rem; opacity: 0.5; text-align: center;">
+            <i class="fas fa-sync-alt"></i> Actualización automática cada 10 minutos
+        </p>
+    </section>
+
+    <section id="diccionario" style="background: white;">
+        <span class="section-tag">Sabiduría Ancestral</span>
+        <h2>Diccionario Meteorológico</h2>
+        <div class="dictionary-grid">
+            <!-- Qom -->
+            <div class="dict-card">
+                <h3>Qom (L'aqtaqa)</h3>
+                <div class="dict-list">
+                    <div class="dict-item"><span class="term">Sol</span> <span class="trans">Nala’</span></div>
+                    <div class="dict-item"><span class="term">Lluvia</span> <span class="trans">Auot</span></div>
+                    <div class="dict-item"><span class="term">Viento</span> <span class="trans">La’at</span></div>
+                    <div class="dict-item"><span class="term">Calor</span> <span class="trans">Ntap</span></div>
+                    <div class="dict-item"><span class="term">Frío</span> <span class="trans">Latomaxa</span></div>
+                </div>
+            </div>
+            <!-- Wichí -->
+            <div class="dict-card">
+                <h3>Wichí (Lhamtés)</h3>
+                <div class="dict-list">
+                    <div class="dict-item"><span class="term">Sol</span> <span class="trans">Fwala</span></div>
+                    <div class="dict-item"><span class="term">Lluvia</span> <span class="trans">Womchä</span></div>
+                    <div class="dict-item"><span class="term">Viento</span> <span class="trans">Inwäk</span></div>
+                    <div class="dict-item"><span class="term">Calor</span> <span class="trans">Nahayofw</span></div>
+                    <div class="dict-item"><span class="term">Frío</span> <span class="trans">Techäj</span></div>
+                </div>
+            </div>
+            <!-- Moqoit -->
+            <div class="dict-card">
+                <h3>Moqoit (La'qaatqa)</h3>
+                <div class="dict-list">
+                    <div class="dict-item"><span class="term">Sol</span> <span class="trans">RA>AASA</span></div>
+                    <div class="dict-item"><span class="term">Lluvia</span> <span class="trans">ỸAXAT</span></div>
+                    <div class="dict-item"><span class="term">Viento</span> <span class="trans">NONOT</span></div>
+                    <div class="dict-item"><span class="term">Calor</span> <span class="trans">PA>ỸIAXA</span></div>
+                    <div class="dict-item"><span class="term">Frío</span> <span class="trans">NO>OOMAXA</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ GALERÍA ═══════════════ -->
+    <section id="galeria">
+        <span class="section-tag"><i class="fas fa-images"></i> Material del Proyecto</span>
+        <h2>Nuestro Camino</h2>
+        <p class="section-subtitle">Del laboratorio al campo: el desarrollo del TOTU en imágenes.</p>
+
+        <div class="gallery-grid" id="gallery-grid">
+            <div class="gallery-item" data-index="0">
+                <img src="assets/gallery/prototipo-dos.jpg" alt="Dos prototipos TOTU" loading="lazy">
+                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item portrait" data-index="1">
+                <img src="assets/gallery/equipo-evento.jpg" alt="Equipo TOTU en evento" loading="lazy">
+                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item portrait" data-index="2">
+                <img src="assets/gallery/emprende-cordoba.jpg" alt="Emprende U Córdoba 2025" loading="lazy">
+                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item portrait" data-index="3">
+                <img src="assets/gallery/innpulsate-sf.jpg" alt="Innpulsate Santa Fe 2025" loading="lazy">
+                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item" data-index="4">
+                <img src="assets/gallery/ensamble.jpg" alt="Ensamble del prototipo" loading="lazy">
+                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item portrait" data-index="5">
+                <img src="assets/gallery/presentacion.jpg" alt="Presentación pública" loading="lazy">
+                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item portrait" data-index="6">
+                <img src="assets/gallery/desarrollo.jpg" alt="Etapas de desarrollo" loading="lazy">
+                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item" data-index="7">
+                <img src="assets/gallery/primeras-etapas.jpg" alt="Primeras etapas del proyecto" loading="lazy">
+                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item portrait" data-index="8">
+                <img src="assets/gallery/evento2.jpg" alt="Evento de presentación" loading="lazy">
+                <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+        </div>
+
+        <!-- Videos -->
+        <div class="video-section">
+            <h3 class="video-section-title"><i class="fas fa-play-circle"></i> El Prototipo en Acción</h3>
+            <div class="video-grid">
+                <div class="video-card">
+                    <video controls preload="metadata" poster="assets/gallery/prototipo-dos.jpg">
+                        <source src="assets/gallery/primeras-pruebas_h264.mp4" type="video/mp4; codecs=avc1">
+                        <source src="assets/gallery/primeras-pruebas.mp4" type="video/mp4">
+                    </video>
+                    <p class="video-label">Primeras Pruebas</p>
+                </div>
+                <div class="video-card">
+                    <video controls preload="metadata" poster="assets/gallery/prototipo-dos.jpg">
+                        <source src="assets/gallery/test-totu_h264.mp4" type="video/mp4; codecs=avc1">
+                        <source src="assets/gallery/test-totu.mp4" type="video/mp4">
+                    </video>
+                    <p class="video-label">Test del Dispositivo</p>
+                </div>
+                <div class="video-card">
+                    <video controls preload="metadata" poster="assets/gallery/prototipo-dos.jpg">
+                        <source src="assets/gallery/simbolos-totu_h264.mp4" type="video/mp4; codecs=avc1">
+                        <source src="assets/gallery/simbolos-totu.mp4" type="video/mp4">
+                    </video>
+                    <p class="video-label">Símbolos TOTU</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar">&times;</button>
+        <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+        <img id="lightbox-img" src="" alt="Foto ampliada">
+        <button class="lightbox-nav next" id="lightbox-next" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+
+    <section id="simulador" style="text-align: center;">
+        <span class="section-tag">Interactúa</span>
+        <h2>Simulador de Alerta TOTU</h2>
+        <p style="margin-bottom: 2rem;">Elegí un idioma y un fenómeno para ver cómo TOTU lo comunica de forma inclusiva.</p>
+
+        <!-- Selector de idioma -->
+        <div class="lang-selector" id="lang-selector">
+            <button class="lang-btn active" id="lang-es" onclick="setLang('es')">🇦🇷 Español</button>
+            <button class="lang-btn" id="lang-qom" onclick="setLang('qom')">🌿 Qom</button>
+            <button class="lang-btn" id="lang-wichi" onclick="setLang('wichi')">🌿 Wichí</button>
+            <button class="lang-btn" id="lang-moqoit" onclick="setLang('moqoit')">🌿 Moqoit</button>
+        </div>
+
+        <!-- Botones de fenómeno -->
+        <div class="sim-buttons">
+            <button onclick="simulate('sol')" class="sim-btn sim-sol"><i class="fas fa-sun"></i> Sol</button>
+            <button onclick="simulate('lluvia')" class="sim-btn sim-lluvia"><i class="fas fa-cloud-rain"></i> Lluvia</button>
+            <button onclick="simulate('viento')" class="sim-btn sim-viento"><i class="fas fa-wind"></i> Viento</button>
+        </div>
+
+        <!-- Dispositivo virtual -->
+        <div id="totu-device" class="totu-device-box">
+            <div id="totu-light" class="totu-light"></div>
+            <h3 id="totu-text" class="totu-main-text">--</h3>
+            <p id="totu-subtext" class="totu-sub-text">Esperando señal...</p>
+            <div id="totu-lang-tag" class="totu-lang-tag"></div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="logo" style="color: white; justify-content: center; margin-bottom: 2rem;">
+            <i class="fas fa-cloud-sun"></i> TOTU
+        </div>
+        <p>Tecnología Meteorológica Observacional del Tiempo Universal.</p>
+        <p style="opacity: 0.6; margin-top: 1rem;">&copy; 2026 Resistencia, Chaco. Meteorotech Inclusiva.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
